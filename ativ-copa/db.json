@@ -1,0 +1,74 @@
+[
+    {
+        "id": "1",
+        "grupo": "A",
+        "selecao": "Brasil",
+        "bandeira": "https://upload.wikimedia.org/wikipedia/en/0/05/Flag_of_Brazil.svg"
+    },
+    {
+        "id": "2",
+        "grupo": "A",
+        "selecao": "Camarões",
+        "bandeira": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Flag_of_Cameroon.svg"
+    },
+    {
+        "id": "3",
+        "grupo": "B",
+        "selecao": "Argentina",
+        "bandeira": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Flag_of_Argentina.svg"
+    },
+    {
+        "id": "4",
+        "grupo": "B",
+        "selecao": "México",
+        "bandeira": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Flag_of_Mexico.svg"
+    },
+    {
+        "id": "5",
+        "grupo": "C",
+        "selecao": "França",
+        "bandeira": "https://upload.wikimedia.org/wikipedia/en/c/c3/Flag_of_France.svg"
+    },
+    {
+        "id": "6",
+        "grupo": "C",
+        "selecao": "Austrália",
+        "bandeira": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Flag_of_Australia.svg"
+    },
+    {
+        "id": "7",
+        "grupo": "D",
+        "selecao": "Japão",
+        "bandeira": "https://upload.wikimedia.org/wikipedia/en/9/9e/Flag_of_Japan.svg"
+    },
+    {
+        "id": "8",
+        "grupo": "D",
+        "selecao": "Espanha",
+        "bandeira": "https://upload.wikimedia.org/wikipedia/en/9/9a/Flag_of_Spain.svg"
+    },
+    {
+        "id": "9",
+        "grupo": "E",
+        "selecao": "Portugal",
+        "bandeira": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Flag_of_Portugal.svg"
+    },
+    {
+        "id": "10",
+        "grupo": "E",
+        "selecao": "Canadá",
+        "bandeira": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Flag_of_Canada.svg"
+    },
+    {
+        "id": "11",
+        "grupo": "F",
+        "selecao": "Alemanha",
+        "bandeira": "https://upload.wikimedia.org/wikipedia/en/b/ba/Flag_of_Germany.svg"
+    },
+    {
+        "id": "12",
+        "grupo": "F",
+        "selecao": "Coreia do Sul",
+        "bandeira": "https://upload.wikimedia.org/wikipedia/commons/0/09/Flag_of_South_Korea.svg"
+    }
+]
